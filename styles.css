@@ -1,14 +1,15 @@
 :root{
-  --bg: #0A0B14;
-  --bg-soft: #10121F;
-  --card: #1E1B33;
-  --line: rgba(201, 196, 216, 0.14);
-  --ink: #E9E4D8;
-  --ink-dim: #A9A6BE;
+  --bg: #0A1020;
+  --bg-soft: #0F1830;
+  --card: #16233A;
+  --line: rgba(160, 185, 220, 0.16);
+  --ink: #F2F4F8;
+  --ink-dim: #A7B3C6;
   --gold: #FF0080;
   --gold-soft: rgba(255, 0, 128, 0.35);
+  --teal: #3FB5A3;
   --silver: #B9C4D0;
-  --violet: #2A2140;
+  --violet: #16233A;
   --nebula-1: rgba(255, 0, 128, 0.30);
   --nebula-2: rgba(122, 90, 220, 0.26);
   --nebula-3: rgba(60, 160, 220, 0.18);
@@ -25,7 +26,7 @@ body{
   background: var(--bg);
   color: var(--ink);
   font-family: var(--body);
-  line-height: 1.6;
+  line-height: 1.7;
   overflow-x: hidden;
   position: relative;
 }
@@ -44,7 +45,7 @@ body{
   content:'';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(10,11,20,0.15) 0%, rgba(10,11,20,0.75) 55%, rgba(10,11,20,0.95) 100%);
+  background: linear-gradient(180deg, rgba(10,22,48,0.35) 0%, rgba(10,16,32,0.8) 55%, rgba(10,16,32,0.96) 100%);
 }
 
 section, header, footer, main{ position: relative; z-index: 1; }
@@ -168,16 +169,66 @@ h1, h2, h3{
 
 /* section shell */
 .section{
-  padding: 7rem 6vw;
+  padding: 8.5rem 6vw;
   border-top: 1px solid var(--line);
 }
 .section-head{
   max-width: 60ch;
-  margin-bottom: 3.5rem;
+  margin-bottom: 4.5rem;
 }
 .section-head h2{
   font-size: clamp(1.7rem, 3vw, 2.4rem);
   margin-top: 0.6rem;
+}
+.section-intro{
+  margin-top: 1.1rem;
+  color: var(--ink-dim);
+  font-size: 1.05rem;
+}
+
+/* aula moonlorian */
+button.cta{ background: none; font: inherit; font-family: var(--mono); font-size: 0.85rem; }
+.workshop-card{
+  max-width: 760px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  padding: 3rem 2.8rem;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 1.3rem;
+}
+.workshop-label{
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+}
+.workshop-card h3{ font-size: clamp(1.4rem, 2.4vw, 1.8rem); color: var(--ink); }
+.workshop-desc{ color: var(--ink); font-size: 1.05rem; }
+.workshop-facts{
+  display: grid;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 1.4rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.workshop-facts div{ display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; }
+.workshop-facts dt{
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+  padding-top: 0.2rem;
+}
+.workshop-facts dd{ color: var(--ink); font-size: 0.96rem; }
+.workshop-note{ color: var(--ink-dim); font-size: 0.9rem; }
+.workshop-card .cta{ background: var(--gold); color: var(--bg); font-weight: 500; }
+.workshop-card .cta:hover{ filter: brightness(1.12); }
+@media (max-width: 560px){
+  .workshop-card{ padding: 2.2rem 1.5rem; }
+  .workshop-facts div{ grid-template-columns: 1fr; gap: 0.1rem; }
 }
 
 /* services grid */
@@ -190,7 +241,7 @@ h1, h2, h3{
 }
 .phase-card{
   background: var(--violet);
-  padding: 2.4rem 2rem;
+  padding: 2.8rem 2.4rem;
   display:flex; flex-direction:column; gap: 1.1rem;
 }
 .phase-card .moon{
