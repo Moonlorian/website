@@ -48,7 +48,6 @@ const translations = {
     footer_tagline: "Aula Moonlorian · IA · Ciberseguridad · Blockchain",
     footer_legal: "Aviso legal",
     footer_privacy: "Privacidad",
-    footer_cookies: "Cookies",
     footer_terms: "Condiciones",
     accreditation_text: "Persona assessora acreditada per",
     accreditation_link: "ACCIÓ, Generalitat de Catalunya"
@@ -102,7 +101,6 @@ const translations = {
     footer_tagline: "Aula Moonlorian · IA · Ciberseguretat · Blockchain",
     footer_legal: "Avís legal",
     footer_privacy: "Privacitat",
-    footer_cookies: "Galetes",
     footer_terms: "Condicions",
     accreditation_text: "Persona assessora acreditada per",
     accreditation_link: "ACCIÓ, Generalitat de Catalunya"
@@ -156,7 +154,6 @@ const translations = {
     footer_tagline: "Aula Moonlorian · AI · Cybersecurity · Blockchain",
     footer_legal: "Legal notice",
     footer_privacy: "Privacy",
-    footer_cookies: "Cookies",
     footer_terms: "Terms",
     accreditation_text: "Accredited advisor with",
     accreditation_link: "ACCIÓ, Catalonia Trade & Investment"
