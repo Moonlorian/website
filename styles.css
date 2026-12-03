@@ -226,6 +226,16 @@ button.cta{ background: none; font: inherit; font-family: var(--mono); font-size
 .workshop-note{ color: var(--ink-dim); font-size: 0.9rem; }
 .workshop-card .cta{ background: var(--gold); color: var(--bg); font-weight: 500; }
 .workshop-card .cta:hover{ filter: brightness(1.12); }
+@media (min-width: 1000px){
+  .aula{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 5rem;
+    align-items: center;
+  }
+  .aula .section-head{ margin-bottom: 0; }
+  .aula .workshop-card{ max-width: none; }
+}
 @media (max-width: 560px){
   .workshop-card{ padding: 2.2rem 1.5rem; }
   .workshop-facts div{ grid-template-columns: 1fr; gap: 0.1rem; }
