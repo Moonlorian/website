@@ -46,8 +46,7 @@ const translations = {
     contact_email_btn: "Escríbenos por email",
     contact_note: "Al pulsar se abrirá tu gestor de correo habitual.",
     footer_tagline: "Aula Moonlorian · IA · Ciberseguridad · Blockchain",
-    footer_legal: "Aviso legal",
-    footer_privacy: "Privacidad",
+    footer_legal: "Aviso legal y privacidad",
     footer_terms: "Condiciones",
     accreditation_text: "Persona assessora acreditada per",
     accreditation_link: "ACCIÓ, Generalitat de Catalunya"
@@ -99,8 +98,7 @@ const translations = {
     contact_email_btn: "Escriu-nos un correu",
     contact_note: "En clicar s'obrirà el teu gestor de correu habitual.",
     footer_tagline: "Aula Moonlorian · IA · Ciberseguretat · Blockchain",
-    footer_legal: "Avís legal",
-    footer_privacy: "Privacitat",
+    footer_legal: "Avís legal i privacitat",
     footer_terms: "Condicions",
     accreditation_text: "Persona assessora acreditada per",
     accreditation_link: "ACCIÓ, Generalitat de Catalunya"
@@ -152,8 +150,7 @@ const translations = {
     contact_email_btn: "Email us",
     contact_note: "This opens your default mail app.",
     footer_tagline: "Aula Moonlorian · AI · Cybersecurity · Blockchain",
-    footer_legal: "Legal notice",
-    footer_privacy: "Privacy",
+    footer_legal: "Legal notice and privacy",
     footer_terms: "Terms",
     accreditation_text: "Accredited advisor with",
     accreditation_link: "ACCIÓ, Catalonia Trade & Investment"
