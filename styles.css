@@ -1,3 +1,25 @@
+/* Self-hosted fonts (SIL OFL, see assets/fonts/): no requests to Google */
+@font-face{
+  font-family: 'Outfit'; font-style: normal; font-weight: 300 700; font-display: swap;
+  src: url('assets/fonts/outfit-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face{
+  font-family: 'Outfit'; font-style: normal; font-weight: 300 700; font-display: swap;
+  src: url('assets/fonts/outfit-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face{
+  font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 500; font-display: swap;
+  src: url('assets/fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face{
+  font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 500; font-display: swap;
+  src: url('assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root{
   --bg: #0A1020;
   --bg-soft: #0F1830;
@@ -373,6 +395,47 @@ footer .footer-links a:hover{ color: var(--ink); }
   color: var(--ink);
   border-bottom: 1px solid var(--line);
 }
+.legal h3{
+  font-size: 1.02rem;
+  margin: 1.6rem 0 0.6rem;
+  color: var(--ink);
+}
+.legal ul{
+  color: var(--ink-dim);
+  margin: 0 0 1rem 1.2rem;
+  font-size: 0.96rem;
+}
+.legal li{ margin-bottom: 0.45rem; }
+.legal li::marker{ color: var(--teal); }
+.legal strong{ color: var(--ink); font-weight: 500; }
+.legal .lead{ color: var(--ink); font-size: 1.02rem; }
+.legal .updated{
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+}
+.legal .model{
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--teal);
+  padding: 1.6rem 1.8rem;
+  margin: 1rem 0 1.4rem;
+}
+.legal .model p{ margin-bottom: 0.7rem; }
+.legal .model p:last-child{ margin-bottom: 0; }
+.legal .cta{ border-bottom: 1px solid var(--gold); background: var(--gold); color: var(--bg); font-weight: 500; margin: 0.4rem 0 1.4rem; }
+.legal .cta:hover{ filter: brightness(1.12); }
+.lang-switch a{
+  border: 1px solid var(--line);
+  color: var(--ink-dim);
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+}
+.lang-switch a:hover{ color: var(--ink); }
+.lang-switch a.active{ border-color: var(--gold); color: var(--gold); }
+footer .footer-links{ flex-wrap: wrap; }
 .back-link{
   display:inline-block;
   margin-bottom: 2rem;
